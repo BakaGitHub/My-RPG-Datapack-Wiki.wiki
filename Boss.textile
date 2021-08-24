@@ -2,7 +2,7 @@ There are so many boss in this datapack
 (WARNING ALMOST ALL BOSS IS CAN DESTORY ALL BLOCK AROUND THEM)
 
 1.Skeleton King Boss level 1
-> -1 Ability
+-1 Ability
 -20 Hp
 -30 Armor
 -Full 60 protection armor
@@ -20,7 +20,7 @@ There are so many boss in this datapack
 -Throw 1 Netherite Ingot And 1 Bow Into Floor To Summon This Boss
 
 3.Space Zombie Level 1
-> -10 Damage Per Hit
+-10 Damage Per Hit
 -100 Hp
 -30 Armor
 -2 Loot Drop
@@ -29,7 +29,7 @@ There are so many boss in this datapack
 -Throw 8 Tinted Glass And 24 Obsidian Into Floor To Summon This Boss
 
 4.Space Zombie Level 2
-> -30 Damage Per Hit
+-30 Damage Per Hit
 -250 Hp
 -30 Armor
 -2 Loot Drop
@@ -38,7 +38,7 @@ There are so many boss in this datapack
 -Throw 10 Fermented spider eye And 18 Tinted Glass Into Floor To Summon This Boss
 
 5.Giant Magma Cube Boss
-> -So Much Attack Damage (It So Strong)
+-So Much Attack Damage (It So Strong)
 -500 Hp
 -30 Armor
 -1 Loot Drop (100%)
