@@ -1,0 +1,45 @@
+1.Ender Dragon Boots
+x2 Attack Speed
++5 Armor
+-Drop From Ender Dragon (10%)
+
+2.Ender Dragon Helmet
++50% Damage
++5 Armor
+-Drop From Ender Dragon (10%)
+
+3.Ender Dragon Leggings
++14 Armor
+-Craft By Use 4 Dragon Crystal And 2 Nether Star Throw into Floor
+
+4.Ender Dragon Chestplate
++10 Hp
++9 Armor
+Craft Partten (Craft in Crafting Table)
+"121" 1 = Dragon Crystal / 4 = Nether Star
+"131" 2 = Dragon Head
+"141" 3 = Netherite Chestplate
+
+5.Ultimate Ender Dragon Helmet
++10 Armor
+x2 Attack Damage
+-Craft By Use 1 Ender Dragon Helmet And 3 Ultimate Fragments Throw into Floor
+
+6.Ultimate Ender Dragon Boots
++10 Armor
+x2.5 Attack Speed
+-Craft By Use 1 Ender Dragon Boots And 2 Ultimate Fragments Throw into Floor
+
+7.Ultimate Ender Dragon Chestplate
++14 Armor
++40 Hp
+-Craft By Use 1 Ender Dragon Chestplate And 4 Ultimate Fragments Throw into Floor
+
+8.Ultimate Ender Dragon Leggings
++20 Armor
+-Craft By Use 1 Ender Dragon Leggings And 3 Ultimate Fragments Throw into Floor
+
+
+
+
+
