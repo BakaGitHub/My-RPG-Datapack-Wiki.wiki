@@ -47,6 +47,42 @@ There are so many boss in this datapack
 -Fast Speed
 -Spawn in xyz 0 100 0 every hour
 
+6.Strong Beast Monster
+-400 Hp
+-Max Speed
+-50 Damage Per Hit
+-30 Armor
+-0 Ability
+-2 Loot Drop
+-Throw 64 Beef And 5 Ocean Shard Into Floor To Summon This Boss
+-This Boss will give you Combat Exp from kill
+
+7.Looker Eye
+-1000 Hp
+-15 Armor
+-50% Speed
+-Bow Power 90 Punch 5
+-2 Loot Drops (Use Monster Eye To Get Drop If You not use Monster Eye You Will Not Get Drop)
+-5 Ability
+-Use 2 Monster Eye (Drop From Strong Beast Monster) To Summon This Boss (Right Click)
+-This Boss will give you Combat Exp from kill
+-You Will Get Drop From Use Monster Eye ONLY
+
+8.Nuclear Monster (Strongest Boss For Now)
+-10000 Hp
+-40 Damage Per Hit
+-50% Speed
+-3 Loot Drops
+-3 Ability
+
+9.Wither Boss (Vanilla Boss)
+-3 Loot Drops (Nether Star, Wither Skeleton Skull, Wither Soul Sword)
+
+10.Ender Dragon Drop (Vanilla Boss)
+-6 Loot Drops (Ender Dragon Boots, Ender Dragon Helmet, Dragon Crystal, Dragon Head, Ultimate Fragment, Dragon Ring)
+
+
+
 
 
 
