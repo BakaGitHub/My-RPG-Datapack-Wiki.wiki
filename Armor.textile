@@ -39,6 +39,33 @@ x2.5 Attack Speed
 +20 Armor
 -Craft By Use 1 Ender Dragon Leggings And 3 Ultimate Fragments Throw into Floor
 
+9.Titanium Helmet
++10 Armor
++10% Attack Damage
++7 Hp
++20% Attack Speed
+-Craft By Use 1 Netherite Helmet And 1 Titanium Ore Throw into Floor
+
+10.Titanium Boots
++10 Armor
++10% Attack Damage
++7 Hp
++20% Attack Speed
+-Craft By Use 1 Netherite Boots And 1 Titanium Ore Throw into Floor
+
+11.Titanium Leggings
++10 Armor
++10% Attack Damage
++7 Hp
++20% Attack Speed
+-Craft By Use 1 Netherite Leggings And 1 Titanium Throw into Floor
+
+12.Titanium Chestplate
++10 Armor
++10% Attack Damage
++7 Hp
++20% Attack Speed
+-Craft By Use 1 Netherite Chestplate And 1 Titanium Throw into Floor
 
 
 
