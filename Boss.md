@@ -2,9 +2,9 @@ There are so many boss in this datapack
 (WARNING ALMOST ALL BOSS IS CAN DESTORY ALL BLOCK AROUND THEM)
 
 1.Skeleton King Boss level 1
--1 Ability
--20 Hp
--30 Armor
+> -1 Ability
+> -20 Hp
+> -30 Armor
 -Full 60 protection armor
 -1 Loot Drop
 -Bow Power 40 Punch 20
