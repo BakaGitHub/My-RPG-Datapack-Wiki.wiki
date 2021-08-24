@@ -74,6 +74,8 @@ There are so many boss in this datapack
 -50% Speed
 -3 Loot Drops
 -3 Ability
+-30 Armor
+-Throw 1 Glow Uranium And 1 Lava Bucket Into Water To Summon This Boss
 
 9.Wither Boss (Vanilla Boss)
 -3 Loot Drops (Nether Star, Wither Skeleton Skull, Wither Soul Sword)
