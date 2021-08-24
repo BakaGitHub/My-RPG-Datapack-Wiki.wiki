@@ -1,3 +1,4 @@
+*Ender Dragon Armor*
 1.Ender Dragon Boots
 x2 Attack Speed
 +5 Armor
@@ -20,6 +21,7 @@ Craft Partten (Craft in Crafting Table)
 "131" 2 = Dragon Head
 "141" 3 = Netherite Chestplate
 
+*Ultimate Ender Dragon Armor*
 5.Ultimate Ender Dragon Helmet
 +10 Armor
 x2 Attack Damage
@@ -39,6 +41,7 @@ x2.5 Attack Speed
 +20 Armor
 -Craft By Use 1 Ender Dragon Leggings And 3 Ultimate Fragments Throw into Floor
 
+*Titanium Armor*
 9.Titanium Helmet
 +10 Armor
 +10% Attack Damage
@@ -66,6 +69,42 @@ x2.5 Attack Speed
 +7 Hp
 +20% Attack Speed
 -Craft By Use 1 Netherite Chestplate And 1 Titanium Throw into Floor
+
+*Uranium Armor*
+13.Uranium Helmet
++20 Hp
++25% Attack Speed
++15% Attack Damage
++20 Armor
+-Craft By Use 1 Titanium Helmet And 1 Glow Urainum Throw into Floor
+
+14.Uranium Chestplate
++20 Hp
++25% Attack Speed
++15% Attack Damage
++20 Armor
+-Craft By Use 1 Titanium Chestplate And 1 Glow Urainum Throw into Floor
+
+15.Uranium Boots
++20 Hp
++25% Attack Speed
++15% Attack Damage
++20 Armor
+-Craft By Use 1 Titanium Boots And 1 Glow Urainum Throw into Floor
+
+16.Uranium Leggings
++20 Hp
++25% Attack Speed
++15% Attack Damage
++20 Armor
+-Craft By Use 1 Titanium Leggings And 1 Glow Urainum Throw into Floor
+
+
+
+
+
+
+
 
 
 
