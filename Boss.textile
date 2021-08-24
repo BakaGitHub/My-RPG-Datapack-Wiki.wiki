@@ -11,7 +11,7 @@ There are so many boss in this datapack
 -Throw 2 Ancient Debris And 1 Bow Into Floor To Summon This Boss
 
 2.Skeleton King Boss Level 2
-> -2 Ability
+-2 Ability
 -20 Hp
 -30 Armor
 -Full 60 protection armor and 75 protection helmet
